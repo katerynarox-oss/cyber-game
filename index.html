@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Cyber Security Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>🔐 LOGIN SYSTEM v1.3 (legacy access enabled)</h1>
+      <input id="user" placeholder="username" />
+      <input id="pass" type="password" placeholder="password" />
+
+      <button onclick="login()">Login</button>
+
+      <p id="msg"></p>
+      <p class="ghost">system_hint.log</p>
+      <!-- 💡 Hint  -->
+      <p style="opacity: 0.6; font-size: 14px">
+        Hint: Default users often exist in systems...
+      </p>
+
+      <!-- student / 1234 -->
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- 
+SYSTEM LOG (internal):
+
+user: student
+pass: 1234
+
+Note: default credentials should be removed...
+-->
+  </body>
+</html>
